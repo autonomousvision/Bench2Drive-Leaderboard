@@ -127,9 +127,10 @@ Last updated: 11. Dec. 2026
 | [LinkVLA](https://arxiv.org/abs/2603.01441)                                                                                                                    |   91.01   |   74.55   | 2026 |    -     |
 | [TFv6](https://arxiv.org/abs/2512.20563)                                                                                                                       |   95.28   |   86.81   | 2026 |   CVPR   |
 | [BridgeDrive (LEAD)](https://arxiv.org/abs/2509.23589v4)                                                                                                       |   96.34   |   89.25   | 2026 |   ICLR   |
-| [TFv6+ScaleDrive](https://arxiv.org/abs/2611.02853)                                                                                                            |   96.65   | **90.45** | 2026 |    -     |
+| [TFv6+ScaleDrive](https://arxiv.org/abs/2611.02853)                                                                                                            |   96.65   |   90.45   | 2026 |    -     |
 | [DRIFT](https://arxiv.org/abs/2611.24719)                                                                                                                      |   97.03   |   89.39   | 2026 |    -     |
-| [ActionTTT](https://arxiv.org/abs/2612.11112)                                                                                                                      | **97.07** |   89.6   | 2026 |    -     |
+| [ActionTTT](https://arxiv.org/abs/2612.11112)                                                                                                                      |   97.07   |   89.6   | 2026 |    -     |
+| [Pilot 5.5](https://github.com/nicklausroach/pilot55-bench2drive/tree/09637919424ba92eb9e4693dc91b312331a717e4)                                                | **97.85** | **93.86** | 2026 |    -     |
 | ---                                                                                                                                                            |    ---    |    ---    | ---  |   ---    |
 | *[Think2Drive](https://arxiv.org/abs/2402.16720)*                                                                                                              |  *91.85*  |  *85.41*  | 2024 |   ECCV   |
 | *[LEAD](https://arxiv.org/abs/2512.20563)*                                                                                                                     |  *96.78*  |  *96.59*  | 2026 |   CVPR   |
